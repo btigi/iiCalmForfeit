@@ -5,9 +5,18 @@ iiCalmForfeit is a C# library targetting .NET8 providing basic functions to supp
 
 | Name   | Read | Write | Comment
 |--------|:----:|-------|--------
+| 000    | ✗   |   ✗   | 
+| BIN    | ✗   |   ✗   | 
+| BLD    | ✗   |   ✗   | 
+| DAT    | ✗   |   ✗   | Multiple formats?
+| RDF    | ✔   |   ✗   | 
+| SDC    | ✗   |   ✗   | 
+| TL2    | ✗   |   ✗   | Plain text
 | TL2    | ✔   |   ✗   | 
 | TLH    | ✔   |   ✗   | 
-| RDF    | ✔   |   ✗   | 
+| TLX    | ✗   |   ✗   | 
+| WXM    | ✗   |   ✗   | 
+
 
 ## Usage
 
