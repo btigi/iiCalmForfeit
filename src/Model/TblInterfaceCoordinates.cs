@@ -1,0 +1,72 @@
+﻿namespace ii.CalmForfeit.Model
+{
+    public class TblInterfaceCoordinates
+    {
+        public string radrbx { get; set; } = string.Empty;
+        public string radrby { get; set; } = string.Empty;
+        public string radrbx2 { get; set; } = string.Empty;
+        public string radrby2 { get; set; } = string.Empty;
+        public string bpanelx { get; set; } = string.Empty;
+        public string bpanely { get; set; } = string.Empty;
+        public string bpanelx2 { get; set; } = string.Empty;
+        public string bpanely2 { get; set; } = string.Empty;
+        public string shuty { get; set; } = string.Empty;
+        public string mmapx { get; set; } = string.Empty;
+        public string mmapy { get; set; } = string.Empty;
+        public string mmapx2 { get; set; } = string.Empty;
+        public string mmapy2 { get; set; } = string.Empty;
+        public string tabx { get; set; } = string.Empty;
+        public string taby { get; set; } = string.Empty;
+        public string tabstep { get; set; } = string.Empty;
+        public string tabx2 { get; set; } = string.Empty;
+        public string taby2 { get; set; } = string.Empty;
+        public string tabx3 { get; set; } = string.Empty;
+        public string taby3 { get; set; } = string.Empty;
+        public string lit1x { get; set; } = string.Empty;
+        public string lit2x { get; set; } = string.Empty;
+        public string lit3y { get; set; } = string.Empty;
+        public string lit4x { get; set; } = string.Empty;
+        public string lity { get; set; } = string.Empty;
+        public string litstep { get; set; } = string.Empty;
+        public string btnx1 { get; set; } = string.Empty;
+        public string btnx2 { get; set; } = string.Empty;
+        public string btnx3 { get; set; } = string.Empty;
+        public string btnx4 { get; set; } = string.Empty;
+        public string btnx5 { get; set; } = string.Empty;
+        public string btnx6 { get; set; } = string.Empty;
+        public string shutx7 { get; set; } = string.Empty;
+        public string shutx8 { get; set; } = string.Empty;
+        public string shutx9 { get; set; } = string.Empty;
+        public string shutx10 { get; set; } = string.Empty;
+        public string shutx11 { get; set; } = string.Empty;
+        public string shuty2 { get; set; } = string.Empty;
+        public string barmax { get; set; } = string.Empty;
+        public string barmax2 { get; set; } = string.Empty;
+        public string shutmax { get; set; } = string.Empty;
+        public string tabmax { get; set; } = string.Empty;
+        public string tabpointx { get; set; } = string.Empty;
+        public string tabpointy { get; set; } = string.Empty;
+        public string tabpointx2 { get; set; } = string.Empty;
+        public string tabpointy2 { get; set; } = string.Empty;
+        public string tabsellx { get; set; } = string.Empty;
+        public string tabselly { get; set; } = string.Empty;
+        public string tabsellx2 { get; set; } = string.Empty;
+        public string tabselly2 { get; set; } = string.Empty;
+        public string tabrepairx { get; set; } = string.Empty;
+        public string tabrepairy { get; set; } = string.Empty;
+        public string tabrepairx2 { get; set; } = string.Empty;
+        public string tabrepairy2 { get; set; } = string.Empty;
+        public string tabupgradex { get; set; } = string.Empty;
+        public string tabupgradey { get; set; } = string.Empty;
+        public string tabupgradex2 { get; set; } = string.Empty;
+        public string tabupgradey2 { get; set; } = string.Empty;
+        public string taboptx { get; set; } = string.Empty;
+        public string tabopty { get; set; } = string.Empty;
+        public string taboptx2 { get; set; } = string.Empty;
+        public string tabopty2 { get; set; } = string.Empty;
+        public string pwrx { get; set; } = string.Empty;
+        public string pwry { get; set; } = string.Empty;
+        public string pwrx2 { get; set; } = string.Empty;
+        public string pwry2 { get; set; } = string.Empty;
+    }
+}

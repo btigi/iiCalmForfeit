@@ -11,7 +11,7 @@ iiCalmForfeit is a C# library targetting .NET8 providing basic functions to supp
 | DAT    | ✗   |   ✗   | Multiple formats?
 | RDF    | ✔   |   ✗   | 
 | SDC    | ✗   |   ✗   | 
-| TL2    | ✗   |   ✗   | Plain text
+| TBL    | ✔   |   ✗   | Plain text
 | TL2    | ✔   |   ✗   | 
 | TLH    | ✔   |   ✗   | 
 | TLX    | ✗   |   ✗   | 
@@ -63,3 +63,5 @@ $ dotnet build
 ## Licencing
 
 iiCalmForfeit is licensed under the MIT license. Full licence details are available in license.md
+
+Thanks to 'Black Nyasher' for the 'Dominion Modding Guide' for information on the TBL files.
