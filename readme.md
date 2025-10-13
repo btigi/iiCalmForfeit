@@ -9,7 +9,7 @@ iiCalmForfeit is a C# library targetting .NET8 providing basic functions to supp
 | BIN    | ✗   |   ✗   | 
 | BLD    | ✗   |   ✗   | 
 | DAT    | ✗   |   ✗   | Multiple formats?
-| RDF    | ✔   |   ✗   | 
+| RDF    | ✔   |   ✔   | 
 | SDC    | ✗   |   ✗   | 
 | TBL    | ✔   |   ✗   | Plain text
 | TL2    | ✔   |   ✗   | 
