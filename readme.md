@@ -11,7 +11,7 @@ iiCalmForfeit is a C# library targetting .NET8 providing basic functions to supp
 | DAT    | ✗   |   ✗   | Multiple formats?
 | RDF    | ✔   |   ✔   | 
 | SDC    | ✗   |   ✗   | 
-| TBL    | ✔   |   ✗   | Plain text
+| TBL    | ✔   |   ✔   | Plain text
 | TL2    | ✔   |   ✗   | 
 | TLH    | ✔   |   ✗   | 
 | TLX    | ✗   |   ✗   | 
@@ -23,9 +23,13 @@ iiCalmForfeit is a C# library targetting .NET8 providing basic functions to supp
 Sample code to use the library is provided below.
 
 ```csharp
+// TBL
+var tblProcessor = new TblProcessor();
+var dependencyInfo = tblProcessor.Read<TblDepends>(@"D:\Games\DominionStormOverGift3\depends.tbl", TblType.Depends);
+
 // RDF
 var rdfProcessor = new RdfProcessor();
-var files = rdfProcessor.Process(@"D:\Games\DominionStormOverGift3\audio.rdf");
+var files = rdfProcessor.Read(@"D:\Games\DominionStormOverGift3\audio.rdf");
 foreach (var file in files)
 {
     File.WriteAllBytes(@$"D:\data\DominionStormOverGift3\{file.filename}", file.bytes);
