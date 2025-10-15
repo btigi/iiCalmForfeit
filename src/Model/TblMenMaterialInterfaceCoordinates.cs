@@ -3,11 +3,11 @@ namespace ii.CalmForfeit.Model
 {
     public class TblMenMaterialInterfaceCoordinates
     {
-        public string MenCostIconX { get; set; } = string.Empty;
-        public string MenCostIconY { get; set; } = string.Empty;
-        public string MenCostStrX { get; set; } = string.Empty;
-        public string MaterialCostIconX { get; set; } = string.Empty;
-        public string MaterialCostIconY { get; set; } = string.Empty;
-        public string MaterialCostStrX { get; set; } = string.Empty;
+        public int MenCostIconX { get; set; } = 0;
+        public int MenCostIconY { get; set; } = 0;
+        public int MenCostStrX { get; set; } = 0;
+        public int MaterialCostIconX { get; set; } = 0;
+        public int MaterialCostIconY { get; set; } = 0;
+        public int MaterialCostStrX { get; set; } = 0;
     }
 }

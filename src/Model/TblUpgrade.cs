@@ -2,8 +2,8 @@
 {
     public class TblUpgrade
     {
-        public string X { get; set; } = string.Empty;
-        public string Y { get; set; } = string.Empty;
-        public string Pause { get; set; } = string.Empty;        
+        public int X { get; set; } = 0;
+        public int Y { get; set; } = 0;
+        public int Pause { get; set; } = 0;
     }
 }
